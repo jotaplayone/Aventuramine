@@ -1,0 +1,11 @@
+modulos:
+  contratos: true
+  eventos: true
+  cazarrecompensas: true
+  clanes: true
+  habilidades: true
+  nombres: true
+  chat: true
+minutos-entre-eventos: 20
+jugadores-minimos-evento: 2
+zona-horaria: "America/Bogota"

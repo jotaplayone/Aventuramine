@@ -1,0 +1,12 @@
+name: AventuraPlus
+version: '1.0'
+main: AventuraPlus
+api-version: '1.21.11'
+commands:
+  aventura: {description: Ayuda}
+  perfil: {description: Ver perfil}
+  contratos: {description: Misiones diarias}
+  top: {description: Ranking}
+  clan: {description: Clanes}
+  cazar: {description: Jugadores buscados}
+  evento: {description: Evento actual}
